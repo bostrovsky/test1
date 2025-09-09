@@ -1,0 +1,24 @@
+# Editor directories
+.bmad-core/
+.claude/
+.cursor/
+
+# Web bundles (if these are build outputs)
+web-bundles/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+*.log
